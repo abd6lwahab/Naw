@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>أساسيات التبريد والتكييف | كتاب تفاعلي</title>
+<style>
+:root{--navy:#102a43;--blue:#176b87;--cyan:#dff4f7;--gold:#d9a441;--ink:#243b53;--muted:#627d98;--paper:#f5f8fb;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.9}
+header{background:linear-gradient(135deg,#102a43,#176b87);color:white;padding:36px 20px 30px;text-align:center}
+header .tag{display:inline-block;border:1px solid #9fd3df;border-radius:30px;padding:4px 15px;font-size:13px}
+h1{font-size:clamp(27px,5vw,43px);margin:16px 0 6px}header p{margin:3px;color:#e6f6fa}
+.cover{max-width:1000px;margin:24px auto;padding:28px;background:white;border-radius:18px;box-shadow:0 8px 28px #102a4312}
+.student{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:22px}
+.student div{background:#f1f7fa;border-right:4px solid var(--gold);padding:12px 16px;border-radius:9px}
+nav{position:sticky;top:0;z-index:5;background:#fff;box-shadow:0 2px 10px #102a4314;padding:9px;display:flex;gap:8px;overflow:auto;justify-content:center}
+nav a{white-space:nowrap;color:var(--navy);text-decoration:none;padding:7px 12px;border-radius:20px;font-size:14px}
+nav a:hover{background:var(--cyan)}
+main{max-width:1000px;margin:22px auto;padding:0 14px}
+section{background:white;border-radius:16px;padding:24px;margin:18px 0;box-shadow:0 5px 20px #102a430b;scroll-margin-top:75px}
+h2{color:var(--navy);border-bottom:2px solid var(--cyan);padding-bottom:8px;margin-top:0}
+h3{color:var(--blue);margin-bottom:5px}
+.callout{background:#edf8fa;border-right:4px solid var(--blue);padding:12px 16px;border-radius:8px;margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.tile{background:#f5f8fb;border:1px solid #e3edf2;border-radius:12px;padding:14px}
+.tile b{color:var(--blue)}
+button{background:var(--blue);color:#fff;border:0;border-radius:9px;padding:10px 16px;cursor:pointer;font:inherit}
+button:hover{background:var(--navy)}
+details{border:1px solid #dbe7ee;border-radius:10px;padding:12px 15px;margin:10px 0}
+summary{cursor:pointer;color:var(--navy);font-weight:bold}
+.diagram{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;margin:18px 0}
+.part{background:#e8f5f8;border:2px solid #7ab8c7;border-radius:10px;padding:12px;text-align:center;min-width:120px;font-weight:bold}
+.arrow{font-size:24px;color:var(--gold)}
+.question{padding:14px;border:1px solid #dbe7ee;border-radius:12px;margin:12px 0}
+.question label{display:block;padding:4px 0;cursor:pointer}
+.result{font-weight:bold;margin-top:10px}
+.flash{background:#102a43;color:#fff;border-radius:12px;padding:22px;text-align:center;min-height:110px;display:grid;place-items:center;margin:12px 0}
+footer{text-align:center;color:var(--muted);padding:24px}
+small{color:var(--muted)}
+@media(max-width:600px){section{padding:18px}nav{justify-content:flex-start}}
+</style>
+</head>
+<body>
+<header>
+ <span class="tag">كتاب تعليمي تفاعلي • Interactive Learning Book</span>
+ <h1>أساسيات التبريد والتكييف</h1>
+ <p>Refrigeration and Air Conditioning Fundamentals</p>
+ <p>مفاهيم أساسية • مكونات • دورات تبريد • أنشطة وتقويم</p>
+</header>
+<div class="cover">
+ <h2 style="text-align:center;border:0">بيانات إعداد المشروع</h2>
+ <div class="student">
+  <div><small>إعداد الطالب</small><br><b>مصطفي غريب يوسف ابوالنصر</b></div>
+  <div><small>القسم</small><br><b>قسم تبريد وتكيف</b></div>
+  <div><small>مقدم إلى</small><br><b>م/ احمد عنتر</b></div>
+ </div>
+ <div class="callout"><b>فكرة الكتاب:</b> تحويل المحتوى النظري إلى تعلم نشط من خلال الشرح المنظم، والرسوم التوضيحية، والأنشطة القصيرة، وبطاقات المراجعة، والاختبارات ذات التصحيح الفوري.</div>
+</div>
+<nav>
+<a href="#intro">مقدمة</a><a href="#basics">المبادئ</a><a href="#cycle">دورة التبريد</a><a href="#parts">المكونات</a><a href="#ac">التكييف</a><a href="#activities">أنشطة</a><a href="#quiz">اختبار</a><a href="#refs">المراجع</a>
+</nav>
+<main>
+<section id="intro">
+<h2>مقدمة وأهداف التعلم</h2>
+<p>يقدم هذا الكتاب مدخلاً مبسطاً إلى علم التبريد والتكييف، ويربط المفاهيم الحرارية بالمكونات المستخدمة في أنظمة التبريد. صُمم المحتوى للمراجعة والتعلم الذاتي، مع أنشطة تساعد الطالب على الفهم والتطبيق.</p>
+<h3>بنهاية دراسة الكتاب يُتوقع أن يكون الطالب قادراً على أن:</h3>
+<ul>
+<li>يشرح معنى التبريد والفرق بين الحرارة ودرجة الحرارة.</li>
+<li>يتتبع مسار وسيط التبريد داخل دورة الانضغاط البخاري.</li>
+<li>يحدد وظيفة الضاغط والمكثف وصمام التمدد والمبخر.</li>
+<li>يميز بصورة عامة بين التبريد والتكييف.</li>
+<li>يجيب عن أسئلة تقويمية ويشرح سبب اختياره.</li>
+</ul>
+</section>
+<section id="basics">
+<h2>الفصل الأول: المبادئ الأساسية للتبريد</h2>
+<h3>ما المقصود بالتبريد؟</h3>
+<p>التبريد هو سحب الحرارة من حيز أو مادة يراد خفض درجة حرارتها، ثم نقل هذه الحرارة إلى وسط آخر. لذلك فالنظام لا «يصنع البرودة» بقدر ما ينقل الحرارة من المكان المراد تبريده.</p>
+<div class="grid">
+ <div class="tile"><b>الحرارة (Heat)</b><br>طاقة تنتقل بسبب وجود فرق في درجة الحرارة.</div>
+ <div class="tile"><b>درجة الحرارة (Temperature)</b><br>مقياس يوضح الحالة الحرارية للمادة.</div>
+ <div class="tile"><b>وسيط التبريد (Refrigerant)</b><br>مائع يدور داخل النظام وينقل الطاقة الحرارية.</div>
+</div>
+<div class="callout"><b>تذكر:</b> تنتقل الحرارة تلقائياً من الجسم الأعلى حرارة إلى الجسم الأقل حرارة.</div>
+<h3>تغير حالة وسيط التبريد</h3>
+<p>قد يتغير وسيط التبريد بين الحالة السائلة والغازية. ويُستفاد من امتصاص الحرارة أثناء التبخر ومن التخلص من الحرارة أثناء التكثف في تشغيل دورة التبريد.</p>
+<details><summary>نشاط سريع: فكر ثم اكشف الإجابة</summary>
+<p><b>السؤال:</b> لماذا نشعر ببرودة عند تبخر سائل من سطح ما؟</p>
+<p><b>الإجابة:</b> لأن عملية التبخر تحتاج إلى طاقة حرارية، فيمتص السائل هذه الطاقة من السطح المحيط به، فتنخفض درجة حرارة السطح.</p>
+</details>
+</section>
+<section id="cycle">
+<h2>الفصل الثاني: دورة الانضغاط البخاري</h2>
+<p>تُعد دورة الانضغاط البخاري (Vapor Compression Refrigeration Cycle) من أكثر الدورات استخداماً في أجهزة التبريد والتكييف.</p>
+<div class="diagram" aria-label="مخطط مبسط لدورة التبريد">
+ <div class="part">الضاغط<br><small>Compressor</small></div><span class="arrow">←</span>
+ <div class="part">المكثف<br><small>Condenser</small></div><span class="arrow">←</span>
+ <div class="part">صمام التمدد<br><small>Expansion Device</small></div><span class="arrow">←</span>
+ <div class="part">المبخر<br><small>Evaporator</small></div>
+</div>
+<p><small>اتبع المسار من الضاغط إلى المكثف ثم جهاز التمدد فالمبخر، ثم يعود وسيط التبريد إلى الضاغط. الرسم تخطيطي تعليمي مبسط.</small></p>
+<ol>
+<li><b>الضغط (Compression):</b> يرفع الضاغط ضغط وسيط التبريد ودرجة حرارته، ويُخرجه عادةً في صورة بخار مرتفع الضغط.</li>
+<li><b>التكثيف (Condensation):</b> يطرد وسيط التبريد الحرارة إلى الوسط المحيط ويتحول إلى سائل.</li>
+<li><b>التمدد (Expansion):</b> ينخفض ضغط وسيط التبريد ودرجة حرارته عبر جهاز التمدد.</li>
+<li><b>التبخر (Evaporation):</b> يمتص وسيط التبريد الحرارة من الحيز المراد تبريده ويتحول إلى بخار.</li>
+</ol>
+<div class="callout"><b>سؤال للفهم:</b> أي جزء يمتص الحرارة من الحيز المراد تبريده؟ الإجابة: المبخر.</div>
+</section>
+<section id="parts">
+<h2>الفصل الثالث: المكونات الرئيسية</h2>
+<div class="grid">
+ <div class="tile"><h3>1. الضاغط (Compressor)</h3><p>يسحب بخار وسيط التبريد من المبخر ويرفع ضغطه، ويساعد على استمرار حركة المائع داخل الدائرة.</p></div>
+ <div class="tile"><h3>2. المكثف (Condenser)</h3><p>ينقل الحرارة من وسيط التبريد إلى الهواء أو الماء المحيط، فيتكثف البخار إلى سائل.</p></div>
+ <div class="tile"><h3>3. جهاز التمدد (Expansion Device)</h3><p>ينظم مرور وسيط التبريد ويُحدث هبوطاً في الضغط قبل دخوله إلى المبخر.</p></div>
+ <div class="tile"><h3>4. المبخر (Evaporator)</h3><p>يمتص الحرارة من الحيز أو المادة المراد تبريدها، فيتبخر وسيط التبريد داخله.</p></div>
+</div>
+<details><summary>قارن بين المكثف والمبخر</summary>
+<p><b>المكثف:</b> يطرد الحرارة من وسيط التبريد إلى الوسط الخارجي.</p>
+<p><b>المبخر:</b> يمتص الحرارة من الحيز المراد تبريده إلى وسيط التبريد.</p>
+</details>
+<details><summary>ما الفرق بين الضاغط وجهاز التمدد؟</summary>
+<p>الضاغط يرفع ضغط وسيط التبريد ويستهلك شغلاً، أما جهاز التمدد فيخفض الضغط وينظم تدفق المائع.</p>
+</details>
+</section>
+<section id="ac">
+<h2>الفصل الرابع: مقدمة في تكييف الهواء</h2>
+<p>تكييف الهواء (Air Conditioning) هو معالجة الهواء للتحكم في خصائصه بما يحقق ظروفاً مناسبة للاستخدام، وقد تشمل هذه المعالجة درجة الحرارة والرطوبة والنظافة وحركة الهواء.</p>
+<div class="grid">
+ <div class="tile"><b>درجة الحرارة</b><br>ضبط حرارة الهواء إلى المستوى المطلوب.</div>
+ <div class="tile"><b>الرطوبة</b><br>التحكم في كمية بخار الماء الموجودة في الهواء.</div>
+ <div class="tile"><b>تنقية الهواء</b><br>تقليل الغبار وبعض الملوثات باستخدام المرشحات المناسبة.</div>
+ <div class="tile"><b>توزيع الهواء</b><br>إيصال الهواء المعالج إلى أجزاء الحيز.</div>
+</div>
+<h3>أمثلة على أنظمة التكييف</h3>
+<ul><li>مكيف الشباك (Window Air Conditioner).</li><li>المكيف المنفصل (Split Air Conditioner).</li><li>أنظمة التكييف المركزي (Central Air Conditioning).</li></ul>
+</section>
+<section id="activities">
+<h2>الفصل الخامس: أنشطة تفاعلية ومراجعة</h2>
+<h3>بطاقات المراجعة</h3>
+<p>اضغط على الزر لإظهار المصطلح أو معناه.</p>
+<div class="flash" id="flash">الضاغط (Compressor)</div>
+<button onclick="nextCard()">اعرض البطاقة التالية</button>
+<h3>نشاط ترتيب خطوات الدورة</h3>
+<p>رتب المكونات ذهنياً وفق مسار وسيط التبريد: الضاغط ← المكثف ← جهاز التمدد ← المبخر.</p>
+<p><small>يمكن للطالب رسم الدورة في كراسته وكتابة وظيفة كل مكون بجوار اسمه.</small></p>
+</section>
+<section id="quiz">
+<h2>اختبار قصير – قيّم فهمك</h2>
+<p>اختر إجابة واحدة لكل سؤال، ثم اضغط «تصحيح الاختبار» لمعرفة نتيجتك.</p>
+<form id="quizForm">
+<div class="question"><b>1) ما الجزء الذي يمتص الحرارة من الحيز المراد تبريده؟</b>
+<label><input type="radio" name="q1" value="a"> المكثف</label><label><input type="radio" name="q1" value="b"> المبخر</label><label><input type="radio" name="q1" value="c"> الضاغط</label></div>
+<div class="question"><b>2) ما الوظيفة الأساسية للضاغط؟</b>
+<label><input type="radio" name="q2" value="a"> رفع ضغط وسيط التبريد</label><label><input type="radio" name="q2" value="b"> تنقية هواء الغرفة</label><label><input type="radio" name="q2" value="c"> خفض ضغط وسيط التبريد</label></div>
+<div class="question"><b>3) أين يتخلص وسيط التبريد من الحرارة إلى الوسط المحيط؟</b>
+<label><input type="radio" name="q3" value="a"> المبخر</label><label><input type="radio" name="q3" value="b"> جهاز التمدد</label><label><input type="radio" name="q3" value="c"> المكثف</label></div>
+<div class="question"><b>4) أي مما يلي قد يكون من عناصر تكييف الهواء؟</b>
+<label><input type="radio" name="q4" value="a"> التحكم في الرطوبة</label><label><input type="radio" name="q4" value="b"> زيادة ضغط وسيط التبريد فقط</label><label><input type="radio" name="q4" value="c"> إيقاف حركة الهواء تماماً</label></div>
+<button type="button" onclick="gradeQuiz()">تصحيح الاختبار</button>
+<button type="reset" style="background:#627d98" onclick="document.getElementById('score').textContent=''">إعادة المحاولة</button>
+<div class="result" id="score" aria-live="polite"></div>
+</form>
+</section>
+<section id="refs">
+<h2>المراجع وملاحظة علمية</h2>
+<ol>
+<li>IARE – <i>Refrigeration and Air Conditioning</i>, lecture notes. يتناول مقدمة التبريد، مكونات دورة الانضغاط البخاري، أنظمة الامتصاص والتكييف. <a href="https://www.freebookcentre.net/Mechanical/Refrigeration-and-Airconditioning-Books.html" target="_blank" rel="noopener">صفحة الفهرس والمصدر</a>.</li>
+<li>IGNOU – <i>Basic Principles and Components of Refrigeration System</i>, وحدة تعليمية. <a href="https://www.egyankosh.ac.in/handle/123456789/9305?mode=full" target="_blank" rel="noopener">صفحة الوحدة التعليمية</a>.</li>
+</ol>
+<div class="callout"><b>تنبيه:</b> هذا إصدار تعليمي تمهيدي أُعيدت صياغة محتواه لأغراض مشروع تطوير كتاب تفاعلي، وليس بديلاً عن كتاب المقرر أو تعليمات المعمل. يجب مراجعة التفاصيل الفنية والرسومات النهائية مع مدرس المادة قبل التسليم.</div>
+</section>
+</main>
+<footer>إعداد: مصطفي غريب يوسف ابوالنصر • قسم تبريد وتكيف • مقدم إلى م/ احمد عنتر</footer>
+<script>
+const cards=[
+ ['الضاغط (Compressor)','يرفع ضغط وسيط التبريد ويساعد على تدويره داخل الدائرة.'],
+ ['المكثف (Condenser)','يطرد الحرارة إلى الوسط المحيط ويحوّل البخار إلى سائل.'],
+ ['جهاز التمدد (Expansion Device)','يخفض الضغط وينظم تدفق وسيط التبريد.'],
+ ['المبخر (Evaporator)','يمتص الحرارة من الحيز المراد تبريده.'],
+ ['وسيط التبريد (Refrigerant)','مائع ينقل الطاقة الحرارية خلال دورة التبريد.']
+];
+let cardIndex=0,showMeaning=false;
+function nextCard(){cardIndex=(cardIndex+1)%cards.length;showMeaning=false;document.getElementById('flash').textContent=cards[cardIndex][0];}
+document.getElementById('flash').addEventListener('click',function(){showMeaning=!showMeaning;this.textContent=showMeaning?cards[cardIndex][1]:cards[cardIndex][0];});
+function gradeQuiz(){
+ const answers={q1:'b',q2:'a',q3:'c',q4:'a'};let score=0,answered=0;
+ for(const [q,a] of Object.entries(answers)){const chosen=document.querySelector('input[name="'+q+'"]:checked');if(chosen){answered++;if(chosen.value===a)score++;}}
+ const el=document.getElementById('score');
+ if(answered<4){el.textContent='أجب عن الأسئلة الأربعة أولاً. أجبت عن '+answered+' من 4.';return;}
+ el.textContent='نتيجتك: '+score+' من 4. '+(score===4?'ممتاز!':'راجع الإجابات في الفصول ثم أعد المحاولة.');
+}
+</script>
+</body></html>
